@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="sqlite-jdbc-3_43_2_0_jar">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/out/artifacts/sqlite_jdbc_3_43_2_0_jar/sqlite-jdbc-3_43_2_0_jar.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

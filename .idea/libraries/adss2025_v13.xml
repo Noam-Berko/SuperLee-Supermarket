@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="adss2025_v13">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/release/01/HR/adss2025_v01.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

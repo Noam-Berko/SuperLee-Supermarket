@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="ADSS_Group_S:jar">
+    <output-path>$PROJECT_DIR$/release</output-path>
+    <root id="archive" name="ADSS_Group_S.jar">
+      <element id="module-output" name="ADSS_Group_S" />
+    </root>
+  </artifact>
+</component>

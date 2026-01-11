@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="Storage">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/Storage/out/artifacts/Storage_jar/Storage.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
